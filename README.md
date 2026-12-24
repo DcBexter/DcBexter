@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/DcBexter/pixel-panel"><img src="https://dcbexter.github.io/img/pixel-panel-logo.png" alt="Pixel Panel" title="Schneller Bildbetrachter für Windows und Linux" width="49%"></a>
+<a href="https://github.com/DcBexter/subspace-toolkit"><img src="https://dcbexter.github.io/img/subspace-toolkit-logo.png" alt="Subspace Toolkit" title="Mehr Überblick in Star Trek: Outposts Unknown: weiter herauszoomen und bequemer bauen" width="49%"></a>
+<a href="https://github.com/DcBexter/JustizBeleg"><img src="https://dcbexter.github.io/img/JustizBeleg-logo.png" alt="JustizBeleg" title="E-Rechnungen (ZUGFeRD und XRechnung) einfach erstellen, inklusive Abrechnung nach JVEG" width="49%"></a>
 <a href="https://github.com/DcBexter/platzwart"><img src="https://dcbexter.github.io/img/platzwart-logo.png" alt="Platzwart" title="Zeigt, welche Dateien und Ordner am meisten Platz belegen" width="49%"></a>
+<a href="https://github.com/DcBexter/pixel-panel"><img src="https://dcbexter.github.io/img/pixel-panel-logo.png" alt="Pixel Panel" title="Schneller Bildbetrachter für Windows und Linux" width="49%"></a>
 <a href="https://github.com/DcBexter/MetaboliteDetector"><img src="https://dcbexter.github.io/img/MetaboliteDetector-logo.png" alt="MetaboliteDetector" title="Findet, bestimmt und quantifiziert Substanzen in GC/MS-Messungen" width="49%"></a>
 <a href="https://github.com/DcBexter/twin-panel"><img src="https://dcbexter.github.io/img/twin-panel-logo.png" alt="Twin Panel" title="Dateimanager mit zwei Fenstern für Windows und Linux" width="49%"></a>
-<a href="https://github.com/DcBexter/JustizBeleg"><img src="https://dcbexter.github.io/img/JustizBeleg-logo.png" alt="JustizBeleg" title="E-Rechnungen (ZUGFeRD und XRechnung) einfach erstellen, inklusive Abrechnung nach JVEG" width="49%"></a>
-<a href="https://github.com/DcBexter/subspace-toolkit"><img src="https://dcbexter.github.io/img/subspace-toolkit-logo.png" alt="Subspace Toolkit" title="Mehr Überblick in Star Trek: Outposts Unknown: weiter herauszoomen und bequemer bauen" width="49%"></a>
 </p>
 
 <h3 align="center">Erweiterungen, Skripte und Dienste · Add-ons, scripts and services</h3>
@@ -27,5 +27,4 @@
 <a href="https://github.com/DcBexter/500miles"><img src="https://dcbexter.github.io/img/500miles-logo.png" alt="500miles" title="Addon für World of Warcraft, das beim automatischen Laufen ein zufälliges Lied spielt" width="32%"></a>
 <a href="https://github.com/DcBexter/newstockscanner"><img src="https://dcbexter.github.io/img/newstockscanner-logo.png" alt="New Stock Scanner" title="Findet neue Börsennotierungen in Frankfurt, Hongkong und an der NASDAQ und meldet sie per Telegram" width="32%"></a>
 <a href="https://github.com/DcBexter/conv2x265-ps"><img src="https://dcbexter.github.io/img/conv2x265-ps-logo.png" alt="conv2x265-ps" title="Wandelt eine ganze Videosammlung in H.265 um, damit sie weniger Platz braucht" width="32%"></a>
-<a href="https://github.com/DcBexter/egui-look">egui-look</a>
 </p>
